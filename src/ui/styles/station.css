@@ -1,0 +1,96 @@
+main:not(.playing){width:min(964px,94vw);padding:16px 0}
+main:not(.playing) header{margin-bottom:12px}
+#stats{font-size:15px;letter-spacing:.5px}
+#fullscreen{font-size:12px}
+main:not(.playing) section{height:clamp(142px,100vh - 650px,190px);border-color:#415459}
+main:not(.playing) canvas{height:100%;object-fit:cover;object-position:68% 53%}
+#hero{inset:0 auto 0 0;width:58%;display:flex;flex-direction:column;justify-content:center;padding-left:3.2%;background:linear-gradient(90deg,#08151bd9,transparent)}
+#hero em:before{content:'';display:inline-block;width:8px;height:8px;background:#84dec3;box-shadow:0 0 8px #80f5aa55}
+#hero small{color:#bdcdcc;font-size:12px;letter-spacing:1.6px}
+h1{font:900 clamp(32px,5vw,52px)/1 Consolas,monospace;text-transform:uppercase;letter-spacing:-2px;margin:9px 0;text-shadow:3px 4px #071116}
+#grid{display:grid;grid-template-columns:1fr .97fr 1.12fr;gap:10px;margin:0}
+#grid nav{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr 1.3fr 1fr 1.2fr;background:#16272d;border:1px solid #415459;border-top:0}
+#grid nav button{display:flex;align-items:center;justify-content:center;gap:10px;border:0;border-right:1px solid #364950;background:transparent;padding:12px 4px;font-size:14px;letter-spacing:.3px;text-transform:none}
+#grid nav button:last-child{border:0}
+#grid nav button:hover{background:#263b41}
+#grid .stationAudio{display:flex;flex-direction:column;justify-content:center;gap:5px;padding:8px}
+.audioOption{display:flex;align-items:center;gap:6px;color:#e3e7df;font:bold 14px Consolas,monospace;cursor:pointer}
+.audioOption input{accent-color:#84dec3}
+#grid svg{width:17px;height:17px;color:#8fdac4;flex:none}
+#grid article{padding:14px 16px;display:flex;flex-direction:column;gap:9px;min-width:0;background:#142126;border-color:#35494e;box-shadow:inset 0 2px #24353a}
+#grid h3{display:flex;align-items:center;gap:9px;color:#ffbd75;margin:0 0 4px;border-bottom:1px solid #32454b;padding:0 0 10px;font-size:14px}
+#grid h3 svg{color:inherit}
+#grid h3 small{margin-left:auto;letter-spacing:.4px;color:#a6bcbe;font-size:12px}
+#grid h2{font-size:20px;line-height:1.2}
+#grid .row{gap:5px}
+#grid .row b,#grid .kit b{font-size:15px;letter-spacing:0;text-transform:none;color:#eef3ec}
+#grid .row,#grid p,.kit{color:#bdcece;line-height:1.25}
+#grid .zone{color:#f4f4e9;text-align:center}
+.zone button{font:22px/1 monospace;padding:3px 8px}
+.regionWeather{display:grid;grid-template-columns:repeat(3,1fr);background:#0d191e;padding:8px 0;color:#d4e5e5;font:bold 12px Consolas,monospace}
+.regionWeather>span{display:grid;justify-items:center;gap:4px}
+.regionWeather>span+span{border-left:1px solid #2d4047}
+main:not(.playing) .regionWeather canvas{width:18px;height:18px}
+.risk0{color:#8edec4}
+.risk2{color:#ff9978}
+.kit{font-size:14px;background:#0d191e;padding:7px;text-align:center}
+#grid article>button{padding:10px 6px;font-size:14px;border-bottom:3px solid #081419}
+#grid article>button.go{border-bottom-color:#b56c34}
+#grid article>button:disabled{opacity:1;color:#92a3a6;background:#1a2a30;border-color:#32454b}
+.mission{margin-top:7px}
+.mission em{font:bold 15px Consolas,monospace}
+.meter{height:8px;background:#0a161c;position:relative}
+.meter div{height:100%;background:#82d8bf}
+.meter:after{content:'';position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 calc(10% - 2px),#142126 calc(10% - 2px) 10%)}
+.store .storageButton{margin-left:auto;padding:5px 9px;font-size:12px}
+.stationTrade{display:flex;flex-direction:column;gap:10px;min-width:0}
+#grid .stationTrade article{padding:10px 16px;gap:6px}
+#grid .store .push{min-height:0;padding:6px}
+#grid .stationTrade .market{flex:1;gap:4px}
+#grid .market h3{padding-bottom:6px}
+.ammoGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
+.ammoCard{background:#0d191e}
+.ammoCard>div{display:flex;align-items:center;gap:8px;padding:4px 8px;font:bold 14px Arial}
+#grid .ammoCard svg{width:32px;height:32px}
+.ammoCard>div>div>div{font:12px Consolas,monospace;color:#b4c3c4}
+.ammoCard button{display:flex;width:100%;justify-content:space-between;padding:3px 8px;color:#ffb35e;font:bold 13px Consolas,monospace}
+.ammoCard button span{color:#84dec3}
+.ammoCard button:disabled{opacity:.55}
+@media(max-width:360px){.ammoGrid{grid-template-columns:1fr}}
+.stockGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:5px}
+.stockCell{display:grid;background:#0d191e;text-align:center;font-size:14px;gap:1px;padding-top:3px}
+.stockCell>div{display:flex;align-items:center;justify-content:center;gap:6px}
+#grid .stockCell svg{width:23px;height:23px}
+.stockCell b{font-size:15px}
+.stockCell button{letter-spacing:0;padding:2px;font-size:13px;color:#ffbf77;text-transform:none;margin-top:3px}
+.stockCell button:disabled{opacity:1;color:#8fa4a7;background:#19282e;border-color:#26363b}
+footer{padding:10px 0 0;text-transform:none;font-weight:400;font-size:14px;letter-spacing:0;line-height:1.4}
+#note:before{content:'› ';color:#ffb35e;font-weight:bold}
+button:focus-visible{outline:2px solid #f9c081;outline-offset:2px}
+@media(max-width:890px){
+ #grid{grid-template-columns:1fr 1fr}
+ #grid .stationTrade{grid-column:1/-1}
+ .stockGrid{grid-template-columns:repeat(6,1fr)}
+ #grid nav{grid-template-columns:1fr 1fr}
+ #grid .stationAudio{grid-column:1/-1;flex-direction:row;flex-wrap:wrap;gap:6px 16px;border-top:1px solid #364950}
+}
+@media(max-width:600px){
+ main:not(.playing) section{height:134px}
+ main:not(.playing) header .row{width:100%;gap:5px}
+ #stats{font-size:13px}
+ #fullscreen{font-size:11px;padding:6px}
+ #grid nav svg{width:14px;height:14px}
+ #grid nav button{min-width:0}
+ #grid nav{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #grid{grid-template-columns:1fr}
+ #grid nav button{font-size:13px;gap:5px}
+ .stockGrid{grid-template-columns:repeat(3,1fr)}
+ header .row{flex-wrap:wrap}
+ #hero{width:72%}
+ #hero small{font-size:10px;letter-spacing:0}
+ #hero b{font-size:11px}
+ #grid article{padding:12px}
+}
+
+#grid .trip button.adminTrip{background:#142126;color:#84dec3;border:1px solid #415459;padding:7px;min-height:0}
+#grid .trip button.adminTrip:hover{background:#254341}

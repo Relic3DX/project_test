@@ -1,0 +1,39 @@
+*{box-sizing:border-box}
+body{background:radial-gradient(ellipse at top,#223438,#0a1014 75%);color:#e7e9dd;font:15px Arial;margin:0;min-height:100vh;display:grid;place-items:center}
+main{width:min(1120px,94vw);padding:22px 0}
+header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{margin-bottom:20px}
+b,h3,small,button,footer,#hud{font:bold 13px Consolas,monospace;letter-spacing:1px;text-transform:uppercase}
+.logo{font:900 28px Arial;letter-spacing:6px;display:flex;align-items:center;gap:12px}
+.logo i{width:32px;height:29px;background:#ffb35e;clip-path:polygon(0 100%,50% 0,100% 100%,78% 100%,50% 44%,33% 78%,52% 78%,63% 100%)}
+small,footer{color:#97aaa9;font-size:12px}
+strong{color:#ffb35e}
+em{color:#84dec3;font-style:normal}
+section,article{background:#131e23;border:1px solid #334249}
+section{position:relative;overflow:hidden}
+canvas{width:100%;display:block;image-rendering:pixelated}
+#hero{position:absolute}
+h2{font-size:22px;margin:0}
+p{color:#b4c3c4;line-height:1.5;margin:0}
+button{background:#203036;color:#e3e7df;border:1px solid #425258;padding:12px;cursor:pointer}
+button:hover:not(:disabled){border-color:#ffb35e;color:#ffb35e}
+button:disabled{opacity:.48;cursor:default}
+button.go{margin-top:auto;background:#ffb35e;color:#121d21;border:0;padding:16px;font-size:15px}
+button.go:hover:not(:disabled){background:#ffc785;color:#111}
+button.slim{padding:6px 10px}
+.push{margin-top:auto}
+footer{padding-top:6px;flex-wrap:wrap}
+#hud{display:none;margin-top:12px;line-height:2}
+.playing #hud{display:block}
+.playing #hero,.playing #grid,.playing footer{display:none}
+.playing{width:min(1120px,96vw,150vh)}
+dialog{background:#142126;border:1px solid #557076;color:inherit;width:min(460px,94vw);padding:26px}
+dialog::backdrop{background:#040b0ecc}
+dialog p,dialog .row{margin:16px 0}
+dialog button{width:100%}
+dialog .row button{width:auto}
+#note{color:#8fddc4}
+ @media(max-width:800px){#grid{grid-template-columns:1fr}
+header small{display:none}
+article{padding:16px}
+#hero small{font-size:10px}}

@@ -1,0 +1,20 @@
+.playing #hud{display:flex;justify-content:center;flex-wrap:wrap;gap:4px 22px;margin-top:8px;color:#b1c8cc;text-transform:none;font-size:14px;letter-spacing:0}
+#hud kbd{font:bold 13px Consolas,monospace;color:#e5efeb;background:#223239;padding:2px 6px;border-bottom:2px solid #40565b}
+.playing header{margin-bottom:10px}
+.playing #stats{display:none}
+main.playing{padding:10px 0}
+#overlay{display:none;position:absolute;inset:0;width:100%;height:100%;pointer-events:none;image-rendering:auto}
+.playing #overlay:not([hidden]){display:block}
+#fps{display:none;position:absolute;top:8px;left:50%;transform:translateX(-50%);pointer-events:none;background:#09171dee;color:#d7e8e4;padding:4px 7px;font:bold 12px Consolas,monospace}
+.playing #fps{display:block}
+
+#missionLoading{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:24px;background:radial-gradient(ellipse at center,#182a30 0,#080f13 76%);color:#e7e9dd}
+#missionLoading[hidden]{display:none}
+html:has(#missionLoading:not([hidden])),html:has(#missionLoading:not([hidden])) body{overflow:hidden}
+.missionLoadingPanel{width:min(440px,100%);padding:26px 28px;background:#142126;border:1px solid #415459;box-shadow:inset 0 3px #26383c,0 12px 40px #0007}
+.missionLoadingPanel h2{color:#ffb35e;font:bold clamp(18px,4vw,24px) Consolas,monospace;text-transform:uppercase;letter-spacing:1px}
+#missionLoadingRegion{margin-top:8px;color:#84dec3;font:15px Consolas,monospace}
+.missionLoadingStatus{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:26px 0 9px;font:13px Consolas,monospace;color:#b5c8ca}
+#missionLoadingPercent{color:#ffb35e;font-variant-numeric:tabular-nums;letter-spacing:0}
+#missionLoadingBar{height:13px;padding:2px;background:#091317;border:1px solid #40565b;overflow:hidden}
+#missionLoadingFill{height:100%;width:0;background:#ffb35e;box-shadow:inset 0 -2px #b7773d}
