@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Opar — Stanica 07</title>
+  <link rel="stylesheet" href="src/ui/styles/base.css">
+  <link rel="stylesheet" href="src/ui/styles/dialogs.css">
+  <link rel="stylesheet" href="src/ui/styles/station.css">
+  <link rel="stylesheet" href="src/ui/styles/game.css">
+  <script>window.Ashfall = Object.create(null)</script>
+  <!-- Classic scripts execute in dependency order, including when opened locally. -->
+  <script defer src="src/data/regions.js"></script>
+  <script defer src="src/data/config.js"></script>
+  <script defer src="src/data/maps.js"></script>
+  <script defer src="src/data/weapons.js"></script>
+  <script defer src="src/entities/entity.js"></script>
+  <script defer src="src/entities/actors.js"></script>
+  <script defer src="src/core/audio.js"></script>
+  <script defer src="src/core/clock.js"></script>
+  <script defer src="src/core/simulation.js"></script>
+  <script defer src="src/core/loop.js"></script>
+  <script defer src="src/core/random.js"></script>
+  <script defer src="src/data/items.js"></script>
+  <script defer src="src/data/quests.js"></script>
+  <script defer src="src/data/dialogues.js"></script>
+  <script defer src="src/data/actor-behaviors.js"></script>
+  <script defer src="src/data/interactions.js"></script>
+  <script defer src="src/systems/containers.js"></script>
+  <script defer src="src/data/upgrades.js"></script>
+  <script defer src="src/core/events.js"></script>
+  <script defer src="src/core/commands.js"></script>
+  <script defer src="src/core/command-queue.js"></script>
+  <script defer src="src/core/input.js"></script>
+  <script defer src="src/core/save-schema.js"></script>
+  <script defer src="src/core/storage.js"></script>
+  <script defer src="src/entities/player.js"></script>
+  <script defer src="src/iso/projection.js"></script>
+  <script defer src="src/entities/trees.js"></script>
+  <script defer src="src/iso/camera.js"></script>
+  <script defer src="src/entities/enemies.js"></script>
+  <script defer src="src/iso/depth.js"></script>
+  <script defer src="src/iso/primitives.js"></script>
+  <script defer src="src/systems/grenade.js"></script>
+  <script defer src="src/render/grenade.js"></script>
+  <script defer src="src/systems/mosin.js"></script>
+  <script defer src="src/entities/playerPose.js"></script>
+  <script defer src="src/entities/zombiePose.js"></script>
+  <script defer src="src/entities/zombiePixels.js"></script>
+  <script defer src="src/render/actors.js"></script>
+  <script defer src="src/data/materials.js"></script>
+  <script defer src="src/world/terrain-samples.js"></script>
+  <script defer src="src/render/combat.js"></script>
+  <script defer src="src/render/animation.js"></script>
+  <script defer src="src/render/decals.js"></script>
+  <script defer src="src/render/exit.js"></script>
+  <script defer src="src/render/fire.js"></script>
+  <script defer src="src/render/lighting.js"></script>
+  <script defer src="src/render/lightning.js"></script>
+  <script defer src="src/render/props.js"></script>
+  <script defer src="src/render/remains.js"></script>
+  <script defer src="src/render/scene.js"></script>
+  <script defer src="src/render/shadows.js"></script>
+  <script defer src="src/render/snow.js"></script>
+  <script defer src="src/render/terrain.js"></script>
+  <script defer src="src/render/vegetation.js"></script>
+  <script defer src="src/render/water.js"></script>
+  <script defer src="src/render/weather.js"></script>
+  <script defer src="src/systems/ai.js"></script>
+  <script defer src="src/systems/combat.js"></script>
+  <script defer src="src/systems/economy.js"></script>
+  <script defer src="src/systems/quests.js"></script>
+  <script defer src="src/systems/dialogue.js"></script>
+  <script defer src="src/systems/expedition.js"></script>
+  <script defer src="src/systems/fire.js"></script>
+  <script defer src="src/systems/harvesting.js"></script>
+  <script defer src="src/systems/health.js"></script>
+  <script defer src="src/systems/lightning.js"></script>
+  <script defer src="src/systems/weather.js"></script>
+  <script defer src="src/systems/inventory.js"></script>
+  <script defer src="src/systems/movement.js"></script>
+  <script defer src="src/systems/navigation.js"></script>
+  <script defer src="src/systems/particles.js"></script>
+  <script defer src="src/systems/survival.js"></script>
+  <script defer src="src/systems/visibility.js"></script>
+  <script defer src="src/systems/interactions.js"></script>
+  <script defer src="src/systems/weapons.js"></script>
+  <script defer src="src/ui/dialogs.js"></script>
+  <script defer src="src/ui/fullscreen.js"></script>
+  <script defer src="src/ui/glyphs.js"></script>
+  <script defer src="src/ui/hud.js"></script>
+  <script defer src="src/ui/icons.js"></script>
+  <script defer src="src/ui/inventory.js"></script>
+  <script defer src="src/ui/map.js"></script>
+  <script defer src="src/ui/shop.js"></script>
+  <script defer src="src/data/weather.js"></script>
+  <script defer src="src/ui/station.js"></script>
+  <script defer src="src/ui/weather.js"></script>
+  <script defer src="src/world/climate.js"></script>
+  <script defer src="src/entities/rocks.js"></script>
+  <script defer src="src/entities/props.js"></script>
+  <script defer src="src/world/generator.js"></script>
+  <script defer src="src/world/maps.js"></script>
+  <script defer src="src/world/lakes.js"></script>
+  <script defer src="src/world/radiation.js"></script>
+  <script defer src="src/world/roads.js"></script>
+  <script defer src="src/world/spatial.js"></script>
+  <script defer src="src/world/wind.js"></script>
+  <script defer src="src/core/snapshots.js"></script>
+  <script defer src="src/core/coop-motion.js"></script>
+  <script defer src="src/core/coop.js"></script>
+  <script defer src="src/core/modules.js"></script>
+  <script defer src="src/core/state.js"></script>
+  <script defer src="src/core/actions.js"></script>
+  <script defer src="src/core/session.js"></script>
+  <script defer src="src/main.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="logo"><i></i>Ashfall Project</div>
+      <div class="row">
+        <b id="stats"></b>
+        <button id="fullscreen" class="slim" data-action="toggleScreen" aria-keyshortcuts="F10">⛶ Celá obrazovka · F10</button>
+      </div>
+    </header>
+    <section>
+      <canvas width="560" height="164"></canvas>
+      <canvas id="overlay" aria-hidden="true"></canvas>
+      <span id="fps">— FPS</span>
+      <div id="hero">
+        <b><em>&nbsp; ZÁKLADŇA ONLINE</em></b>
+        <h1>Stanica 07</h1>
+        <small>KARPATY &nbsp; / &nbsp; SEVERNÉ PÁSMO</small>
+      </div>
+    </section>
+    <div id="grid"></div>
+    <div id="hud">
+      <span><kbd>Tab</kbd> Batoh</span>
+      <span><kbd>M</kbd> Mapa</span>
+      <span><kbd>T</kbd> Počasie</span>
+      <span><kbd>L</kbd> Blesk</span>
+      <span><kbd>B</kbd> Režim streľby</span>
+      <span><kbd>P</kbd> Pauza a ovládanie</span>
+    </div>
+    <footer><span id="note" role="status">Spojenie nadviazané. Vyber oblasť výpravy.</span></footer>
+  </main>
+  <div id="missionLoading" hidden>
+    <div class="missionLoadingPanel">
+      <h2 id="missionLoadingTitle">Načítavanie výpravy</h2>
+      <p id="missionLoadingRegion"></p>
+      <div class="missionLoadingStatus">
+        <span id="missionLoadingStage" role="status"></span>
+        <b id="missionLoadingPercent" aria-hidden="true">0%</b>
+      </div>
+      <div id="missionLoadingBar" role="progressbar" aria-label="Načítavanie výpravy" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+        <div id="missionLoadingFill"></div>
+      </div>
+    </div>
+  </div>
+  <dialog></dialog>
+</body>
+</html>
